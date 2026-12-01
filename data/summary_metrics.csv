@@ -1,0 +1,4 @@
+regime,lexical_markers_low,lexical_markers_high,cohort_share_low_pct,cohort_share_high_pct,predictive_r2
+pre_chatgpt_2020_2022,0.98,1.06,0.00,0.86,0.4002
+post_chatgpt_low_shift,,,,,0.2724
+post_chatgpt_high_shift,2.09,2.36,15.50,19.71,0.2381
